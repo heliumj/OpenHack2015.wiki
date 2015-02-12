@@ -38,7 +38,7 @@
     }
 
 
-   calculateDistance() {
+    calculateDistance() {
         // Calculate distance
         // if 0, gameOver()
         // alert on screen
