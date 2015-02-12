@@ -5,48 +5,44 @@
         move...
     };
 
+    //entry
+    initGame(){
+        // Initialize Players
+        // Define Grids
+        // intialize turnCounter
+        takeTurn()
+    }
 
+    updateUI(){
+        // see who's turn it is
+        // get that player's location
+        // redraw 
+    }
 
-//entry
-initGame(){
-    // Initialize Players
-    // Define Grids
-    // intialize turnCounter
-    takeTurn()
-}
+    takeTurn(){
+        UpdateUI();
+        // wait for swipe
+    }
 
-updateUI(){
-    // see who's turn it is
-    // get that player's location
-    // redraw 
-}
+    OnSwipe() {
+        // decide who's turn
+        player.Move();
+        checkTeleport();    
+        calculateDistance(); 
+        turnCounter++;
+        takeTurn();
+    }
 
-takeTurn(){
-    UpdateUI();
-    // wait for swipe
-}
+    checkTeleport(){
+        // Do nothing for now
+    }
 
-OnSwipe() {
-    // decide who's turn
-    player.Move();
-    checkTeleport();    
-    calculateDistance(); 
-    turnCounter++;
-    takeTurn();
-}
+   calculateDistance() {
+        // Calculate distance
+        // if 0, gameOver()
+        // alert on screen
+    }
 
-checkTeleport(){
-    // Do nothing for now
-}
-
-calculateDistance() {
-    // Calculate distance
-    // if 0, gameOver()
-    // alert on screen
-}
-
-
-main(){
-    initGame(); 
-
-}
+    main(){
+        initGame();
+    }
