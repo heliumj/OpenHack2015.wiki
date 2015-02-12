@@ -1,9 +1,9 @@
-class Player: SomeSprite {
-    int x;
-    int y;
-    bool visible;
-    move...
-};
+    class Player: SomeSprite {
+        int x;
+        int y;
+        bool visible;
+        move...
+    };
 
 
 
