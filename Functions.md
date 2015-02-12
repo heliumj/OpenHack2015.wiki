@@ -37,6 +37,7 @@
         // Do nothing for now
     }
 
+
    calculateDistance() {
         // Calculate distance
         // if 0, gameOver()
